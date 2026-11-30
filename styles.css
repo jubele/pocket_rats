@@ -77,3 +77,5 @@ footer a { color: var(--accent); }
   .strip { grid-template-columns: 1fr 1fr; }
   .hero-art { height: 380px; }
 }
+
+.install li, .note { overflow-wrap: anywhere; }
